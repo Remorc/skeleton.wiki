@@ -1,4 +1,4 @@
-```shell
+```bash
 [user]
         name = Your Name Here
         email = Your Email Here
