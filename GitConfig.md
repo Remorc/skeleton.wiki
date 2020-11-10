@@ -13,4 +13,6 @@
         default = simple
 [merge]
         ff = only
+[pager]
+	branch = false
 ```
