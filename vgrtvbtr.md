@@ -1,4 +1,4 @@
-[](https://unsplash.com/photos/zu0byuiwRW4)
+<img src="https://unsplash.com/photos/zu0byuiwRW4">
 
 So you’ve heard about streaming, but are not quite sure how it differs from batch processing. Maybe the concepts of streams seem foreign, and are difficult to wrap your head around. Perhaps the use case for streams is mystifying and unclear. Let’s take a look at streams from a high level.
 
